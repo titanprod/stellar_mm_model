@@ -1,0 +1,2 @@
+/usr/bin/ar qc libMarketMakingLib.a CMakeFiles/MarketMakingLib.dir/src/atomic_trading_data.cpp.o CMakeFiles/MarketMakingLib.dir/src/model.cpp.o CMakeFiles/MarketMakingLib.dir/src/model_lgn.cpp.o CMakeFiles/MarketMakingLib.dir/src/model_writer.cpp.o CMakeFiles/MarketMakingLib.dir/src/tick_to_spread_latency.cpp.o
+/usr/bin/ranlib libMarketMakingLib.a
